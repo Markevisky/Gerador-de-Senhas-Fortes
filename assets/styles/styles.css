@@ -1,0 +1,151 @@
+body {
+    transition: background-color 1s, color 1s;
+    background-color:rgb(221, 221, 221);
+}
+
+body.dark-mode  {
+  background-color: #363636;
+  color: #FFFFFF;
+}
+
+#gerador {
+    margin: 50px auto 0 auto;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    max-width: 700px;
+}
+
+#gerador-texto {
+    padding: 20px;
+    text-align: center;
+    font-style: italic;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 48px;
+}
+
+#gerador-texto-2 {
+    margin: 20px auto;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+#topo-fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+    z-index: 1000;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    font-style: italic;
+}
+
+#topo-direita {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+}
+
+#cadeado {
+    width: 150px;
+    height: 100px;
+    border-radius: 25px;
+}
+
+#senha-gerada {
+    width: 300px;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    cursor: default;
+    user-select: all;
+}
+
+#tema {
+  margin-top: 25px;
+}
+
+#configurador-senha.light-mode {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-image: 
+  linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+  url(../img/gerador.jpg);
+  background-size: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#configurador-senha.dark-mode {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-image: 
+  linear-gradient(rgba(44, 44, 44, 0.9), rgba(44, 44, 44, 0.9)),
+  url(../img/gerador.jpg);
+  background-size: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#configurador-senha h2 {
+  text-align: center;
+}
+
+#configurador-senha fieldset {
+  margin-top: 15px;
+  border: none;
+}
+
+#configurador-senha label {
+  display: block;
+  margin: 5px 0;
+}
+
+#senha-gerada {
+  width: 96%;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  cursor: default;
+  user-select: all;
+}
+
+a {
+  color: #FFFFFF;
+}
+
+.button-senha {
+  margin-top: 0px;
+  margin-left: 0px;
+  margin-right: 0px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid #00ff4c;
+  width: 150px;
+  color: #000000;
+  cursor:pointer;
+  transition: background 0.7s;
+}
+
+button:hover {
+  background-color: #777777;
+  color: #FFFFFF;
+}

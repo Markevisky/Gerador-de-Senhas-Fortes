@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+
+<head>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Fortes</title>
+</head>
+<body>
+    
+    <div id ="topo-fixo">
+        Gerador de Senhas Fortes by <a href="https://github.com/Markevisky" target="_blank">Markevisky</a>
+        <div id="topo-direita"><a href="mailto:markevisky.mv@gmail.com">Fale Conosco</a></div>
+    </div>
+
+    <div id="gerador">
+        <img id="cadeado"src="assets/img/cadeado.jpg" alt="cadeado">
+        <div id="gerador-texto">
+        Gerador de senhas
+        </div>
+    </div>
+
+    <div id="gerador-texto-2">
+    Gere uma senha aleatória e completamente configurável
+        <div id="tema">
+            <button id="toggle-theme" class="button-senha" >Alternar Tema</button>
+        </div>
+    </div>
+
+    <div id="configurador-senha" class="light-mode">
+    <h2>🔐 Personalize sua senha</h2>
+
+    <label for="tamanho-senha">Número de caracteres: <span id="valor-tamanho">12</span></label>
+    <input type="range" id="tamanho-senha" min="6" max="32" value="12">
+
+    <fieldset>
+        <legend>Caracteres incluídos:</legend>
+        <label><input type="checkbox" id="maiusculas" checked> Letra maiúscula</label>
+        <label><input type="checkbox" id="minusculas" checked> Letra minúscula</label>
+        <label><input type="checkbox" id="numeros"> Números</label>
+        <label><input type="checkbox" id="simbolos"> Símbolos</label>
+    </fieldset>
+
+    <button class="button-senha" onclick="gerarSenha()">Gerar Senha</button>
+    <input type="text" id="senha-gerada" readonly placeholder="Sua senha aparecerá aqui">
+    <button class="button-senha" onclick="copiarSenha()">Copiar senha</button>
+    </div>    
+    <script src="assets/script/script.js"></script>
+</body>
+</html>
